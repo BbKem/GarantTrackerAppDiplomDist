@@ -1,0 +1,40 @@
+{
+  "name": "garanttrackerapp",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+  "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "build": "expo export --platform web"
+  },
+  "dependencies": {
+    "@react-native-community/datetimepicker": "8.4.4",
+    "@react-native-picker/picker": "2.11.1",
+    "expo": "54.0.12",
+    "expo-file-system": "~19.0.16",
+    "expo-image-picker": "~17.0.8",
+    "expo-intent-launcher": "~13.0.7",
+    "expo-location": "~19.0.7",
+    "expo-sharing": "~14.0.7",
+    "expo-status-bar": "~3.0.8",
+    "express": "^5.2.1",
+    "firebase": "^9.6.11",
+    "haversine-distance": "^1.2.4",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "react-native": "0.81.4",
+    "react-native-google-places-autocomplete": "^2.5.7",
+    "react-native-safe-area-context": "~5.6.0",
+    "react-native-share": "^12.2.0",
+    "react-native-svg": "15.12.1",
+    "react-native-web": "^0.21.0",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.26.0",
+    "gh-pages": "^6.3.0"
+  },
+  "private": true
+}

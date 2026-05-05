@@ -1,0 +1,4 @@
+[deploy]
+type = "static"
+directory = "dist"
+entry = "dist/index.html"
